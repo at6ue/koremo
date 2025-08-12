@@ -13,7 +13,7 @@ const {
   ViewerProtocolPolicy,
   PriceClass,
 } = require("aws-cdk-lib/aws-cloudfront");
-const { S3Origin } = require("aws-cdk-lib/aws-cloudfront-origins");
+const { S3StaticWebsiteOrigin } = require("aws-cdk-lib/aws-cloudfront-origins");
 const { ARecord, RecordTarget } = require("aws-cdk-lib/aws-route53");
 const { CloudFrontTarget } = require("aws-cdk-lib/aws-route53-targets");
 const { DotEnv } = require("./DotEnv");
@@ -41,7 +41,7 @@ class DistributionStack extends Stack {
         cachedMethods: CachedMethods.CACHE_GET_HEAD,
         cachePolicy: CachePolicy.CACHING_OPTIMIZED,
         viewerProtocolPolicy: ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
-        origin: new S3Origin(originBucket, {
+        origin: new S3StaticWebsiteOrigin(originBucket, {
           customHeaders: {
             Referer: DotEnv.DISTRIBUTION_REFERER,
           },
