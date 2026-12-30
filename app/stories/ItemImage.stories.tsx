@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import ItemImage from "../components/ItemImage";
 
 const meta: Meta<typeof ItemImage> = {

@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import Redirecting from "../components/Redirecting";
 
 const meta: Meta<typeof Redirecting> = {

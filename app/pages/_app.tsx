@@ -3,7 +3,7 @@ import { CachedItemsContextProvider } from "../context/CachedItemsContext";
 import Layout from "../layouts/Layout";
 import "../styles/globals.css";
 
-if (!!process.env.NEXT_PUBLIC_MOCK_RESPONSE_PATH) {
+if (process.env.NEXT_PUBLIC_ENABLE_MOCKS === "true") {
   require("../mocks");
 }
 

@@ -1,13 +1,17 @@
-import { Meta, StoryObj } from "@storybook/react";
-import { userEvent, within } from "@storybook/test";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { userEvent, within } from "storybook/test";
 import Landing from "../components/Landing";
 
-const meta: Meta<typeof Landing> = {
+const meta = {
   component: Landing,
-};
+  args: {
+    hasItemsInWishList: false,
+    start: () => {},
+  },
+} satisfies Meta<typeof Landing>;
 
 export default meta;
-type Story = StoryObj<typeof Landing>;
+type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {

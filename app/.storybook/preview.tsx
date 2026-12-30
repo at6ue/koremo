@@ -1,5 +1,5 @@
 import React from "react";
-import type { Preview } from "@storybook/react";
+import type { Preview } from "@storybook/nextjs-vite";
 import { ThemeProvider } from "@mui/material";
 import MuiTheme from "../layouts/MuiTheme";
 
@@ -11,6 +11,7 @@ const preview: Preview = {
       </ThemeProvider>
     ),
   ],
+
   parameters: {
     actions: { argTypesRegex: "^on[A-Z].*" },
     controls: {
@@ -20,6 +21,8 @@ const preview: Preview = {
       },
     },
   },
+
+  tags: ["autodocs"],
 };
 
 export default preview;

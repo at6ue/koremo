@@ -1,0 +1,196 @@
+{
+  "Items": [
+    {
+      "Item": {
+        "itemCode": "mock-shop-a:coffee-beans",
+        "itemName": "【モック】スペシャルティコーヒー豆 200g",
+        "itemPrice": 1480,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-a",
+        "shopName": "モック珈琲店",
+        "shopUrl": "#",
+        "pointRate": 2,
+        "postageFlag": 0,
+        "reviewAverage": 4.7,
+        "reviewCount": 128,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-b:tea-set",
+        "itemName": "【モック】国産ほうじ茶 ティーバッグ",
+        "itemPrice": 980,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-b",
+        "shopName": "モックお茶の店",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 1,
+        "reviewAverage": 4.5,
+        "reviewCount": 76,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-c:cookie-box",
+        "itemName": "【モック】バタークッキー詰め合わせ",
+        "itemPrice": 2200,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-c",
+        "shopName": "モック洋菓子工房",
+        "shopUrl": "#",
+        "pointRate": 3,
+        "postageFlag": 0,
+        "reviewAverage": 4.8,
+        "reviewCount": 243,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-a:drip-bag",
+        "itemName": "【モック】ドリップバッグコーヒー 10袋",
+        "itemPrice": 1200,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-a",
+        "shopName": "モック珈琲店",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 1,
+        "reviewAverage": 4.6,
+        "reviewCount": 94,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-b:green-tea",
+        "itemName": "【モック】煎茶リーフ 100g",
+        "itemPrice": 1350,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-b",
+        "shopName": "モックお茶の店",
+        "shopUrl": "#",
+        "pointRate": 2,
+        "postageFlag": 0,
+        "reviewAverage": 4.4,
+        "reviewCount": 58,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-c:madeleine",
+        "itemName": "【モック】しっとりマドレーヌ 8個入り",
+        "itemPrice": 1980,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-c",
+        "shopName": "モック洋菓子工房",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 1,
+        "reviewAverage": 4.6,
+        "reviewCount": 112,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-a:decaf",
+        "itemName": "【モック】カフェインレスコーヒー豆",
+        "itemPrice": 1680,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-a",
+        "shopName": "モック珈琲店",
+        "shopUrl": "#",
+        "pointRate": 2,
+        "postageFlag": 0,
+        "reviewAverage": 4.3,
+        "reviewCount": 41,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-b:matcha",
+        "itemName": "【モック】宇治抹茶パウダー 40g",
+        "itemPrice": 1100,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-b",
+        "shopName": "モックお茶の店",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 1,
+        "reviewAverage": 4.7,
+        "reviewCount": 87,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-c:financier",
+        "itemName": "【モック】焦がしバターのフィナンシェ",
+        "itemPrice": 1650,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-c",
+        "shopName": "モック洋菓子工房",
+        "shopUrl": "#",
+        "pointRate": 2,
+        "postageFlag": 0,
+        "reviewAverage": 4.9,
+        "reviewCount": 306,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-a:coffee-dripper",
+        "itemName": "【モック】陶器のコーヒードリッパー",
+        "itemPrice": 2500,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-a",
+        "shopName": "モック珈琲店",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 1,
+        "reviewAverage": 4.5,
+        "reviewCount": 63,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-b:tea-canister",
+        "itemName": "【モック】茶葉保存缶",
+        "itemPrice": 880,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-b",
+        "shopName": "モックお茶の店",
+        "shopUrl": "#",
+        "pointRate": 1,
+        "postageFlag": 0,
+        "reviewAverage": 4.2,
+        "reviewCount": 35,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    },
+    {
+      "Item": {
+        "itemCode": "mock-shop-c:lemon-cake",
+        "itemName": "【モック】瀬戸内レモンケーキ 6個",
+        "itemPrice": 2100,
+        "itemUrl": "#",
+        "shopCode": "mock-shop-c",
+        "shopName": "モック洋菓子工房",
+        "shopUrl": "#",
+        "pointRate": 3,
+        "postageFlag": 0,
+        "reviewAverage": 4.8,
+        "reviewCount": 179,
+        "mediumImageUrls": [{ "imageUrl": "/mock-product.svg" }]
+      }
+    }
+  ]
+}

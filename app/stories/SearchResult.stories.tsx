@@ -1,12 +1,16 @@
-import { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import SearchResult from "../components/SearchResult";
 
-const meta: Meta<typeof SearchResult> = {
+const meta = {
   component: SearchResult,
-};
+  args: {
+    onSelect: () => {},
+    onSearchParamsChange: () => {},
+  },
+} satisfies Meta<typeof SearchResult>;
 
 export default meta;
-type Story = StoryObj<typeof SearchResult>;
+type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {

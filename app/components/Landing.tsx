@@ -1,6 +1,6 @@
 import AddIcon from "@mui/icons-material/Add";
 import InfoIcon from "@mui/icons-material/Info";
-import DeleteIcon from "@mui/icons-material/RemoveCircleOutline";
+import DeleteIcon from "@mui/icons-material/RemoveCircleOutlineOutlined";
 import {
   Button,
   Dialog,

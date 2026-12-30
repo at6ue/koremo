@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import WishListItem from "../components/WishListItem";
 
 const meta: Meta<typeof WishListItem> = {

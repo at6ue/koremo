@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import BackButton from "../../components/buttons/BackButton";
 
 const meta: Meta<typeof BackButton> = {

@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import SearchResultList from "../components/SearchResultList";
 
 const meta: Meta<typeof SearchResultList> = {

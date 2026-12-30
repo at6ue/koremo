@@ -79,8 +79,8 @@ type ItemImageUrl = {
   imageUrl: string;
 };
 
-export type RakutenItem = Item & {
-  imageFlag: number;
+export type RakutenItem = Omit<Item, "itemImage"> & {
+  imageFlag?: number;
   smallImageUrls?: ItemImageUrl[];
   mediumImageUrls?: ItemImageUrl[];
 };

@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import SortConditionDialog from "../components/SortConditionDialog";
 
 const meta: Meta<typeof SortConditionDialog> = {

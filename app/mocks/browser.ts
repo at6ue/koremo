@@ -1,10 +1,11 @@
 import { http, HttpResponse } from "msw";
 import { setupWorker } from "msw/browser";
-import { RakutenItem, RakutenSearchResponse } from "../lib/fetcher";
+import sampleResponse from "../data/sample.json";
+import { RakutenItem } from "../lib/fetcher";
 
 const apiUrl = process.env.NEXT_PUBLIC_SEARCH_API_URL;
-const raw = require(process.env.NEXT_PUBLIC_MOCK_RESPONSE_PATH!);
 const pageSize = 10;
+const body: { Items: { Item: RakutenItem }[] } = sampleResponse;
 
 type ParameterValue = string | string[];
 
@@ -33,11 +34,10 @@ const sorter = (
 
 const handlers = [
   http.post(apiUrl!, async ({ request }) => {
-    const body: RakutenSearchResponse = raw as any;
     const formData = (await request.formData()) ?? {};
     const shopCode = formData.get("shopCode");
     const sort = formData.get("sort");
-    const _page = formData.get("_page");
+    const page = Number(formData.get("page")) || 1;
 
     const items = shopCode
       ? body.Items.filter((i) => i.Item.shopCode === shopCode)
@@ -45,8 +45,6 @@ const handlers = [
     items.sort(sorter(sort));
 
     const count = items.length;
-    const page = Number(_page) || 1;
-
     return HttpResponse.json({
       Items: items.slice((page - 1) * pageSize, page * pageSize),
       count,
