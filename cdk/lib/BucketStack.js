@@ -1,13 +1,8 @@
 // @ts-check
 
 const { Stack, RemovalPolicy } = require("aws-cdk-lib");
-const {
-  PolicyStatement,
-  Effect,
-  ArnPrincipal,
-} = require("aws-cdk-lib/aws-iam");
+const { PolicyStatement, ServicePrincipal } = require("aws-cdk-lib/aws-iam");
 const { Bucket, BlockPublicAccess } = require("aws-cdk-lib/aws-s3");
-const { DotEnv } = require("./DotEnv");
 
 class BucketStack extends Stack {
   /** @readonly */
@@ -18,21 +13,22 @@ class BucketStack extends Stack {
 
     const bucket = new Bucket(this, "Bucket", {
       removalPolicy: RemovalPolicy.DESTROY,
-      blockPublicAccess: BlockPublicAccess.BLOCK_ACLS,
-      publicReadAccess: true,
-      websiteIndexDocument: "index.html",
-      websiteErrorDocument: "404/index.html",
+      blockPublicAccess: BlockPublicAccess.BLOCK_ALL,
     });
 
     bucket.addToResourcePolicy(
       new PolicyStatement({
         actions: ["s3:GetObject"],
-        effect: Effect.DENY,
+        principals: [new ServicePrincipal("cloudfront.amazonaws.com")],
         conditions: {
-          StringNotEquals: { "aws:Referer": DotEnv.DISTRIBUTION_REFERER },
+          StringEquals: {
+            "AWS:SourceAccount": Stack.of(this).account,
+          },
+          ArnLike: {
+            "AWS:SourceArn": `arn:${Stack.of(this).partition}:cloudfront::${Stack.of(this).account}:distribution/*`,
+          },
         },
-        resources: [`${bucket.bucketArn}/*`],
-        principals: [new ArnPrincipal("*")],
+        resources: [bucket.arnForObjects("*")],
       })
     );
 

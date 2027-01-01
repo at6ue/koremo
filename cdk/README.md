@@ -7,7 +7,6 @@ AWS CDK によりインフラを自動生成します。
 - `ZONE_NAME`: Route 53 に登録したドメインのホストゾーン名
 - `API_SUBDOMAIN`: API のサブドメイン名
 - `BUCKET_SUBDOMAIN`: 静的サイトをホストする S3 のサブドメイン
-- `DISTRIBUTION_REFERER`: S3 を参照できるクライアント（CloudFront）を制限するための REFERER ヘッダの値
 
 リポジトリのルートで、以下のコマンドを実行してインフラを作成します。
 

@@ -8,7 +8,6 @@ const {
   ZONE_NAME,
   API_SUBDOMAIN,
   BUCKET_SUBDOMAIN,
-  DISTRIBUTION_REFERER,
 } = process.env;
 
 if (
@@ -16,8 +15,7 @@ if (
   typeof HOSTED_ZONE_ID !== "string" ||
   typeof ZONE_NAME !== "string" ||
   typeof API_SUBDOMAIN !== "string" ||
-  typeof BUCKET_SUBDOMAIN !== "string" ||
-  typeof DISTRIBUTION_REFERER !== "string"
+  typeof BUCKET_SUBDOMAIN !== "string"
 ) {
   throw new Error("Missing environment variables");
 }
@@ -28,7 +26,6 @@ const DotEnv = {
   ZONE_NAME,
   API_SUBDOMAIN,
   BUCKET_SUBDOMAIN,
-  DISTRIBUTION_REFERER,
 };
 
 module.exports = { DotEnv };
