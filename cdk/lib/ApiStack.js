@@ -39,9 +39,10 @@ class ApiStack extends Stack {
       integrationType: "HTTP_PROXY",
       integrationMethod: "GET",
       integrationUri:
-        "https://app.rakuten.co.jp/services/api/IchibaItem/Search/20170706",
+        "https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20260701",
       requestParameters: {
-        "append:querystring.applicationId": DotEnv.APPLICATION_ID,
+        "append:querystring.applicationId": `'${DotEnv.APPLICATION_ID}'`,
+        "append:header.accessKey": `'${DotEnv.APPLICATION_SECRET}'`,
       },
       payloadFormatVersion: "1.0",
     });
@@ -60,9 +61,10 @@ class ApiStack extends Stack {
         integrationType: "HTTP_PROXY",
         integrationMethod: "POST",
         integrationUri:
-          "https://app.rakuten.co.jp/services/api/IchibaItem/Search/20170706",
+          "https://openapi.rakuten.co.jp/ichibams/api/IchibaItem/Search/20260701",
         requestParameters: {
-          "append:querystring.applicationId": DotEnv.APPLICATION_ID,
+          "append:querystring.applicationId": `'${DotEnv.APPLICATION_ID}'`,
+          "append:header.accessKey": `'${DotEnv.APPLICATION_SECRET}'`,
         },
         payloadFormatVersion: "1.0",
       }

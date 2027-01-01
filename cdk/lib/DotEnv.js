@@ -4,6 +4,7 @@ require("dotenv").config();
 
 const {
   APPLICATION_ID,
+  APPLICATION_SECRET,
   HOSTED_ZONE_ID,
   ZONE_NAME,
   API_SUBDOMAIN,
@@ -12,6 +13,7 @@ const {
 
 if (
   typeof APPLICATION_ID !== "string" ||
+  typeof APPLICATION_SECRET !== "string" ||
   typeof HOSTED_ZONE_ID !== "string" ||
   typeof ZONE_NAME !== "string" ||
   typeof API_SUBDOMAIN !== "string" ||
@@ -22,6 +24,7 @@ if (
 
 const DotEnv = {
   APPLICATION_ID,
+  APPLICATION_SECRET,
   HOSTED_ZONE_ID,
   ZONE_NAME,
   API_SUBDOMAIN,
